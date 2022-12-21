@@ -67,6 +67,8 @@ auto(effect, {
 })
 ```
 
+The `Auto` object returned by `auto` is kept alive by the values being observed. If all values being observed are garbage collected, the `Auto` object is too, unless you keep it alive elsewhere (eg: by assigning it to some long-lived object).
+
 &nbsp;
 
 ### when
